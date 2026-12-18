@@ -18,7 +18,16 @@ npm run build
 npm run preview
 ```
 
-The production build is written to `dist/`.
+The production build is written to `dist/`. Preview it locally at `http://localhost:4173/birhanu-portifolio/`.
+
+## Deploy (GitHub Pages)
+
+Live site: **https://buruk4.github.io/birhanu-portifolio/**
+
+- Every push to `main` runs `.github/workflows/deploy.yml`, which installs dependencies, builds the site, and publishes `dist/` to the `gh-pages` branch.
+- GitHub Pages is served from the `gh-pages` branch (**Settings → Pages → Deploy from a branch → `gh-pages` / root**). Pushing to `main` alone does not update the live site unless this workflow runs or you deploy manually.
+- Manual deploy from your machine: `npm run deploy` (builds and pushes `dist/` to `gh-pages`).
+- `vite.config.js` sets the production `base` to `/birhanu-portifolio/` so assets load correctly under the project Pages URL; `npm run dev` still uses `/`.
 
 ## Where to edit your content
 
