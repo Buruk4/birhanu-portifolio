@@ -1,0 +1,16 @@
+.scroll-progress {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 100;
+  height: 3px;
+  pointer-events: none;
+}
+
+.scroll-progress span {
+  display: block;
+  height: 100%;
+  border-radius: 0 2px 2px 0;
+  background: var(--gradient);
+  box-shadow: 0 0 14px rgba(232, 121, 249, 0.7);
+  transition: width 0.08s linear;
+}
